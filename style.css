@@ -1,0 +1,372 @@
+/* ==========================
+   GOOGLE FONT
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    width:100%;
+    height:100vh;
+    overflow:hidden;
+    background:
+    radial-gradient(circle at top,#ff4d9d25 0%,transparent 35%),
+    radial-gradient(circle at bottom,#ff006622 0%,transparent 35%),
+    #080808;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+}
+
+
+/* ==========================
+   FLOATING HEARTS
+========================== */
+
+.hearts{
+    position:fixed;
+    inset:0;
+    overflow:hidden;
+    pointer-events:none;
+}
+
+.hearts span{
+    position:absolute;
+    bottom:-100px;
+    color:#ff4f8b;
+    font-size:24px;
+    animation:float 12s linear infinite;
+    opacity:.6;
+}
+
+.hearts span:nth-child(1){left:5%;animation-duration:8s;font-size:18px;}
+.hearts span:nth-child(2){left:15%;animation-duration:12s;}
+.hearts span:nth-child(3){left:28%;animation-duration:10s;}
+.hearts span:nth-child(4){left:42%;animation-duration:15s;font-size:30px;}
+.hearts span:nth-child(5){left:60%;animation-duration:9s;}
+.hearts span:nth-child(6){left:75%;animation-duration:13s;}
+.hearts span:nth-child(7){left:88%;animation-duration:11s;}
+.hearts span:nth-child(8){left:96%;animation-duration:16s;}
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0) rotate(0deg);
+        opacity:0;
+    }
+
+    20%{
+        opacity:.8;
+    }
+
+    100%{
+        transform:translateY(-120vh) rotate(360deg);
+        opacity:0;
+    }
+
+}
+
+
+/* ==========================
+   PAGE
+========================== */
+
+.page{
+
+    position:absolute;
+    width:100%;
+    height:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    opacity:0;
+    visibility:hidden;
+    transform:scale(.9);
+
+    transition:.8s ease;
+
+}
+
+.page.active{
+
+    opacity:1;
+    visibility:visible;
+    transform:scale(1);
+
+}
+
+
+/* ==========================
+   CARD
+========================== */
+
+.glass-card{
+
+    width:420px;
+    max-width:90%;
+    padding:45px;
+
+    text-align:center;
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.12);
+
+    backdrop-filter:blur(18px);
+
+    border-radius:28px;
+
+    box-shadow:
+    0 0 50px rgba(255,0,100,.18);
+
+}
+
+
+/* ==========================
+   HEART ICON
+========================== */
+
+.heart-icon{
+
+    width:90px;
+    height:90px;
+
+    margin:auto;
+
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:#ff3d87;
+
+    color:white;
+
+    font-size:38px;
+
+    box-shadow:
+
+    0 0 25px #ff3d87,
+    0 0 60px #ff3d87;
+
+    animation:pulse 2s infinite;
+
+}
+
+@keyframes pulse{
+
+    0%,100%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.12);
+    }
+
+}
+
+
+/* ==========================
+   BIG HEART
+========================== */
+
+.big-heart{
+
+    font-size:75px;
+    margin-bottom:15px;
+
+    animation:heartbeat 1s infinite;
+
+}
+
+@keyframes heartbeat{
+
+    0%,100%{
+        transform:scale(1);
+    }
+
+    25%{
+        transform:scale(1.2);
+    }
+
+    50%{
+        transform:scale(.95);
+    }
+
+    75%{
+        transform:scale(1.15);
+    }
+
+}
+
+
+/* ==========================
+   TEXT
+========================== */
+
+h1{
+
+    margin-top:25px;
+    font-size:36px;
+    font-weight:700;
+
+}
+
+.subtitle{
+
+    color:#ffc4db;
+
+}
+
+p{
+
+    margin-top:20px;
+    line-height:1.8;
+    color:#eeeeee;
+    font-size:16px;
+
+}
+
+.final-text{
+
+    font-size:17px;
+
+}
+
+
+/* ==========================
+   BUTTON
+========================== */
+
+.btn{
+
+    margin-top:35px;
+
+    padding:15px 40px;
+
+    border:none;
+
+    border-radius:40px;
+
+    background:linear-gradient(
+    45deg,
+    #ff2b7b,
+    #ff6aa5
+    );
+
+    color:white;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+    box-shadow:
+    0 0 20px rgba(255,0,120,.4);
+
+}
+
+.btn:hover{
+
+    transform:translateY(-5px) scale(1.05);
+
+    box-shadow:
+
+    0 0 30px #ff4f95,
+    0 0 60px rgba(255,0,120,.45);
+
+}
+
+
+/* ==========================
+   MUSIC BUTTON
+========================== */
+
+#musicBtn{
+
+    position:fixed;
+
+    bottom:30px;
+    right:30px;
+
+    width:65px;
+    height:65px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#ff2e81;
+
+    color:white;
+
+    font-size:22px;
+
+    cursor:pointer;
+
+    box-shadow:
+    0 0 25px #ff2e81;
+
+    transition:.3s;
+
+}
+
+#musicBtn:hover{
+
+    transform:rotate(15deg) scale(1.1);
+
+}
+
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:768px){
+
+    h1{
+
+        font-size:28px;
+
+    }
+
+    p{
+
+        font-size:15px;
+
+    }
+
+    .glass-card{
+
+        padding:30px;
+
+    }
+
+    .btn{
+
+        width:100%;
+
+    }
+
+    #musicBtn{
+
+        width:55px;
+        height:55px;
+        font-size:18px;
+
+    }
+
+}
